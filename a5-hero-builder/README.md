@@ -15,7 +15,7 @@ python hero_builder.py
 ## Discussion prompt
 **Why do well-designed functions return values instead of printing them?**
 
-If a function just prints its answer, you can only ever send that answer to the screen. But if it returns the value, the code that called it can do whatever it wants with it — print it, save it, pass it to another function, or use it in a calculation. In my program `roll_damage()` returns the damage number and a message. Right now the menu just prints the message, but if I wanted to build a full battle system I could take that damage number and subtract it from an enemy's health without touching the function at all. That's basically how APIs work — Stripe doesn't print your payment info to a screen, it returns the data so your app can decide what to do with it.
+When a function only prints output, the result is trapped on the screen and cannot be reused elsewhere in the program. Returning values instead lets the calling code store, calculate, or pass that data to other functions without rewriting the underlying logic. In my toolkit, `roll_damage()` returns the damage number so a future battle loop could subtract it directly from enemy health. Real-world payment APIs like Stripe work the same way by returning structured transaction data to your application rather than printing directly to a user's browser.
 
 ## Note on AI use
 I used Claude for hints while debugging and to help write this README. The actual Python code is my own work from class.

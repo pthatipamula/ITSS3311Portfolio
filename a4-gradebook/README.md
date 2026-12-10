@@ -10,12 +10,12 @@ python gradebook.py
 ```
 
 ## Screenshot
-
+![Gradebook Lookup Screenshot](screenshot.png)
 
 ## Discussion prompt
 **What is an upsert, and why do databases use it instead of separate create and update steps?**
 
-An upsert is when a database checks if a record already exists and either updates it or inserts a new one, all in one operation. It's basically what my program does — look up the student first, and only create a new entry if they're not already there. Databases use upserts because doing a separate lookup and then a separate insert creates a gap where two users could try to add the same record at the same time, which causes duplicates. Upserts handle that in one step so there's no chance of a conflict, which is why CRMs like Salesforce use them when importing contact lists.
+An upsert checks whether a record already exists in a database—updating it if found or creating a new one if missing—rather than running two separate operations. My grade book follows this exact pattern by searching the dictionary for a student before either displaying their scores or creating a new entry. In the real world, CRMs like Salesforce use upserts during bulk contact imports to prevent duplicate customer records when multiple team members upload data.
 
 ## Note on AI use
 I used Claude for hints while debugging and to help write this README. The actual Python code is my own work from class.

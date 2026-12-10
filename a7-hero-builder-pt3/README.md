@@ -18,7 +18,7 @@ The tests run first. If they all pass, the game starts.
 ## Discussion prompt
 **When should code raise an exception, and when should it use an assertion?**
 
-Exceptions are for things that you expect could go wrong during normal use — a user types "abc" instead of a number, a file doesn't exist, a network request fails. You catch those with try/except so the program handles them instead of crashing. Assertions are different — they check for bugs in your own code, stuff that should literally never happen if your logic is correct. In my program I used `assert bonus >= 0` because if the bonus is negative, that's a mistake in my code, not something the user did. The key difference is that you can turn assertions off in production for speed, but exceptions always run because bad user input can happen anytime.
+Exceptions handle expected runtime problems caused by outside factors—like a user typing letters instead of a number or a missing save file—so the program can recover gracefully instead of crashing. Assertions catch internal logic bugs that should never happen if the code is written properly, such as my `assert bonus >= 0` check verifying my own math. In a real-world banking or checkout app, exceptions handle bad user form inputs or dropped network connections, while assertions verify during testing that internal account balances or discounts never turn negative.
 
 ## Note on AI use
 I used Claude for hints while debugging and to help write this README. The actual Python code is my own work from class.
