@@ -10,7 +10,7 @@ python gradebook.py
 ```
 
 ## Screenshot
-![gradebook running](screenshot.png)
+
 
 ## Discussion prompt
 **What is an upsert, and why do databases use it instead of separate create and update steps?**
