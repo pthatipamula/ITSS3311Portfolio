@@ -3,7 +3,7 @@
 ## Resume Bullets
 
 **A4 — Student Grade Book Lookup**
-Built a Python grade book that looks up students in a dictionary, reports their average and highest score, and lets you add new students by parsing comma-separated input into a list of integers.
+Built a Python grade book that looks up students in a dictionary, reports their average and highest score, and lets you add new students by combining a comma-separated input into a list of integers.
 
 **A5 — Hero Builder Toolkit**
 Developed a menu-driven RPG toolkit with three functions that use default parameters and return values to create heroes, roll random damage, and calculate level-ups.
@@ -13,4 +13,4 @@ Made the Hero Builder crash-proof with try/except for bad input and missing file
 
 ## Which Card Surprised Me Most
 
-The rubber duck debugging card caught me off guard. I thought it was just a funny programmer thing but it turns out there's actual research showing that students who explain problems out loud learn better, and that the same habit helped new employees score over 20% higher in job training. Now I kind of get why talking through my code with a friend (or a duck) helps me find bugs faster — it forces me to slow down and actually think about what each line is doing instead of just staring at it.
+I was stunned by the Rubber Duck Debugging Card. I had never thought it was anything but some kind of silly thing programmers say, but according to some studies, it seems talking out loud about problems really makes students learn better, and even helps new hires learn over 20% more from training. It kind of makes sense now that talking through the code with a person (or a rubber duck) helps me find bugs quicker because it causes me to think, and I actually take it all in.
